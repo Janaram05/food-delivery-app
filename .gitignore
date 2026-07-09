@@ -1,0 +1,24 @@
+# ==========================
+# Frontend
+# ==========================
+food-delivery-frontend/node_modules/
+food-delivery-frontend/dist/
+food-delivery-frontend/.env
+
+# ==========================
+# Backend
+# ==========================
+food-delivery-backend/build/
+food-delivery-backend/bin/
+
+# Eclipse
+food-delivery-backend/.settings/
+food-delivery-backend/.classpath
+food-delivery-backend/.project
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
