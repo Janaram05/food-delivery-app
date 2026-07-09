@@ -1,0 +1,110 @@
+/* ============================================================
+   DashBite Design System
+   Direction: street-food order ticket -- bold stamped headlines,
+   kraft-paper surfaces, receipt-style totals, stamp-badge ratings.
+   ============================================================ */
+
+:root {
+  /* Color */
+  --ink: #1c1712;
+  --ink-soft: #2c241c;
+  --cream: #fbf3e4;
+  --paper: #fffdf8;
+  --line: #e2d5b8;
+  --line-strong: #cdbb92;
+  --chili: #e8442c;
+  --chili-dark: #c2341f;
+  --turmeric: #f2a93b;
+  --turmeric-dark: #cf8c1f;
+  --basil: #4c7a52;
+  --basil-dark: #365b3b;
+  --charcoal-soft: #6b6259;
+
+  /* Type */
+  --font-display: "Anton", "Arial Narrow", sans-serif;
+  --font-body: "Work Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Courier New", monospace;
+
+  /* Rhythm */
+  --radius-s: 6px;
+  --radius-m: 12px;
+  --radius-l: 20px;
+  --shadow-card: 0 1px 2px rgba(28, 23, 18, 0.06), 0 8px 24px -12px rgba(28, 23, 18, 0.22);
+  --shadow-lift: 0 4px 8px rgba(28, 23, 18, 0.08), 0 20px 40px -16px rgba(28, 23, 18, 0.3);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+}
+
+input,
+textarea {
+  font-family: var(--font-body);
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: var(--chili);
+  color: var(--paper);
+}
+
+:focus-visible {
+  outline: 3px solid var(--turmeric);
+  outline-offset: 2px;
+}
+
+/* Perforated ticket edge -- reused at the top of card components so
+   they read as a torn order-ticket stub. */
+.ticket-notch {
+  height: 10px;
+  background-image: radial-gradient(circle at 10px 0, transparent 6px, var(--cream) 6.5px);
+  background-size: 20px 10px;
+  background-repeat: repeat-x;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

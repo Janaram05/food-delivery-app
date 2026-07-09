@@ -1,0 +1,115 @@
+.profile-container {
+  min-height: calc(100vh - 73px);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 56px 20px;
+}
+
+.profile-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  box-shadow: var(--shadow-card);
+  padding: 40px 36px;
+  width: 100%;
+  max-width: 440px;
+  text-align: center;
+}
+
+.profile-image {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background: var(--chili);
+  color: var(--paper);
+  font-family: var(--font-display);
+  font-size: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 18px;
+  border: 3px solid var(--turmeric);
+}
+
+.profile-card h2 {
+  font-size: 24px;
+  margin-bottom: 4px;
+}
+
+.profile-email-tag {
+  color: var(--charcoal-soft);
+  font-size: 13px;
+  margin-bottom: 26px;
+}
+
+.profile-field {
+  text-align: left;
+  margin-bottom: 16px;
+}
+
+.profile-field label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--charcoal-soft);
+  margin-bottom: 6px;
+}
+
+.profile-field input,
+.profile-field textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-s);
+  background: var(--cream);
+  font-size: 14px;
+  color: var(--ink);
+}
+
+.profile-field input:disabled,
+.profile-field textarea:disabled {
+  background: transparent;
+  border-color: var(--line);
+  color: var(--ink-soft);
+}
+
+.profile-field input:focus,
+.profile-field textarea:focus {
+  border-color: var(--chili);
+  outline: none;
+}
+
+.edit-btn,
+.save-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 13px 18px;
+  border-radius: var(--radius-s);
+  font-weight: 700;
+  font-size: 13.5px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border: none;
+  transition: background 0.15s ease;
+}
+
+.edit-btn {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.edit-btn:hover {
+  background: var(--ink-soft);
+}
+
+.save-btn {
+  background: var(--basil);
+  color: var(--paper);
+}
+
+.save-btn:hover {
+  background: var(--basil-dark);
+}
